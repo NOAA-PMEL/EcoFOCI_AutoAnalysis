@@ -21,7 +21,7 @@
         <att name="keywords">currents, data, depth, eastward, error, local, northward, source, statistics, time, u_1205, v_1206, velocity, vertical, w_1204, Werr_1201</att>
         <att name="license">[standard]</att>
         <att name="standard_name_vocabulary">CF Standard Name Table v70</att>
-        <att name="summary">QC'd (final) Gridded ADCP Vel Data from 17CKP-2A</att>
+        <att name="summary">QC'd (final) Gridded ADCP Vel/EIN Data from 17CKP-2A</att>
         <att name="title">QC'd (final) ADCP Vel Data from 17CKP-2A</att>
     </addAttributes>
     <axisVariable>
@@ -114,7 +114,7 @@
     </dataVariable>
     <dataVariable>
         <sourceName>AGC1_1221</sourceName>
-        <destinationName>AGC1_1221</destinationName>
+        <destinationName>agc1</destinationName>
                     <dataType>double</dataType>
             <addAttributes>
             <att name="missing_value" type="float">-9999.0</att>
@@ -128,7 +128,7 @@
     </dataVariable>
     <dataVariable>
         <sourceName>AGC2_1222</sourceName>
-        <destinationName>AGC2_1222</destinationName>
+        <destinationName>agc2</destinationName>
                     <dataType>double</dataType>
             <addAttributes>
             <att name="missing_value" type="float">-9999.0</att>
@@ -142,7 +142,7 @@
     </dataVariable>
     <dataVariable>
         <sourceName>AGC3_1223</sourceName>
-        <destinationName>AGC3_1223</destinationName>
+        <destinationName>agc3</destinationName>
                     <dataType>double</dataType>
             <addAttributes>
             <att name="missing_value" type="float">-9999.0</att>
@@ -156,7 +156,7 @@
     </dataVariable>
     <dataVariable>
         <sourceName>AGC4_1224</sourceName>
-        <destinationName>AGC4_1224</destinationName>
+        <destinationName>agc4</destinationName>
                     <dataType>double</dataType>
             <addAttributes>
             <att name="missing_value" type="float">-9999.0</att>
