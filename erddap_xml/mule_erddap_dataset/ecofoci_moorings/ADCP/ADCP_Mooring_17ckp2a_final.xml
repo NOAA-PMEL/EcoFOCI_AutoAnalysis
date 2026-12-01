@@ -2,7 +2,7 @@
     <reloadEveryNMinutes>10080</reloadEveryNMinutes>
     
     <fileDir>/home/ecofoci_data/2017/Moorings/17ckp2a/erddap/final_data/</fileDir>
-    <fileNameRegex>.*_vel\.cf\.nc</fileNameRegex>
+    <fileNameRegex>.*(_vel|_ein)\.cf\.nc</fileNameRegex>
     
     <recursive>true</recursive>
     <pathRegex>.*</pathRegex>
@@ -110,6 +110,62 @@
             <att name="colorBarMinimum" type="double">0.0</att>
             <att name="ioos_category">Statistics</att>
             <att name="missing_value" type="double">1.0e35</att>
+        </addAttributes>
+    </dataVariable>
+    <dataVariable>
+        <sourceName>AGC1_1221</sourceName>
+        <destinationName>AGC1_1221</destinationName>
+                    <dataType>double</dataType>
+            <addAttributes>
+            <att name="missing_value" type="float">-9999.0</att>
+            <att name="_FillValue" type="float">1.0e35</att>
+            <att name="colorBarMaximum" type="double">100.0</att>
+            <att name="colorBarMinimum" type="double">0.0</att>
+            <att name="ioos_category">Statistics</att>
+            <att name="long_name">Echo Intensity (AGC) Beam 1</att>
+            <att name="units">counts</att>
+        </addAttributes>
+    </dataVariable>
+    <dataVariable>
+        <sourceName>AGC2_1222</sourceName>
+        <destinationName>AGC2_1222</destinationName>
+                    <dataType>double</dataType>
+            <addAttributes>
+            <att name="missing_value" type="float">-9999.0</att>
+            <att name="_FillValue" type="float">1.0e35</att>
+            <att name="colorBarMaximum" type="double">100.0</att>
+            <att name="colorBarMinimum" type="double">0.0</att>
+            <att name="ioos_category">Statistics</att>
+            <att name="long_name">Echo Intensity (AGC) Beam 2</att>
+            <att name="units">counts</att>
+        </addAttributes>
+    </dataVariable>
+    <dataVariable>
+        <sourceName>AGC3_1223</sourceName>
+        <destinationName>AGC3_1223</destinationName>
+                    <dataType>double</dataType>
+            <addAttributes>
+            <att name="missing_value" type="float">-9999.0</att>
+            <att name="_FillValue" type="float">1.0e35</att>
+            <att name="colorBarMaximum" type="double">100.0</att>
+            <att name="colorBarMinimum" type="double">0.0</att>
+            <att name="ioos_category">Statistics</att>
+            <att name="long_name">Echo Intensity (AGC) Beam 3</att>
+            <att name="units">counts</att>
+        </addAttributes>
+    </dataVariable>
+    <dataVariable>
+        <sourceName>AGC4_1224</sourceName>
+        <destinationName>AGC4_1224</destinationName>
+                    <dataType>double</dataType>
+            <addAttributes>
+            <att name="missing_value" type="float">-9999.0</att>
+            <att name="_FillValue" type="float">1.0e35</att>
+            <att name="colorBarMaximum" type="double">100.0</att>
+            <att name="colorBarMinimum" type="double">0.0</att>
+            <att name="ioos_category">Statistics</att>
+            <att name="long_name">Echo Intensity (AGC) Beam 4</att>
+            <att name="units">counts</att>
         </addAttributes>
     </dataVariable>
 </dataset>
