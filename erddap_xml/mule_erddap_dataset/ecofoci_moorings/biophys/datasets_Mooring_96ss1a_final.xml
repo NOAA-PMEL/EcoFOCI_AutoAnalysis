@@ -1,4 +1,4 @@
-<dataset type="EDDTableFromNcFiles" datasetID="datasets_Mooring_96ss01a_final" active="true">
+<dataset type="EDDTableFromNcFiles" datasetID="datasets_Mooring_96ss1a_final" active="true">
     <reloadEveryNMinutes>10080</reloadEveryNMinutes>
     
     <fileDir>/home/ecofoci_data/1996/Moorings/96ss1a/erddap/final_data/</fileDir>
