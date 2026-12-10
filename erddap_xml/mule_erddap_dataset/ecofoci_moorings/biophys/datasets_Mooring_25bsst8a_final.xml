@@ -1,7 +1,7 @@
 <dataset type="EDDTableFromNcFiles" datasetID="datasets_Mooring_25bsst8a_final" active="true">
     <reloadEveryNMinutes>10080</reloadEveryNMinutes>
     <fileDir>/home/ecofoci_data/2025/Moorings/25bsst8a/final_data_cf/</fileDir>
-    <fileNameRegex>.*\.nc</fileNameRegex>
+    <fileNameRegex>(?i)^(?!.*(?:ein|vel)).*\.nc$</fileNameRegex>
     <recursive>true</recursive>
     <pathRegex>.*</pathRegex>
     <metadataFrom>first</metadataFrom>
