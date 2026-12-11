@@ -1,7 +1,7 @@
-<dataset type="EDDTableFromNcFiles" datasetID="datasets_Mooring_02gbp35b_final" active="true">
+<dataset type="EDDTableFromNcFiles" datasetID="datasets_Mooring_02gbp5b_final" active="true">
     <reloadEveryNMinutes>10080</reloadEveryNMinutes>
     
-    <fileDir>/home/ecofoci_data/2003/Moorings/02gbp35b/erddap/final_data/</fileDir>
+    <fileDir>/home/ecofoci_data/2002/Moorings/02gbp5b/erddap/final_data/</fileDir>
     <fileNameRegex>(?i)^(?!.*(?:ein|vel)).*\.nc$</fileNameRegex>
     
     <recursive>true</recursive>
@@ -27,8 +27,8 @@
         <att name="sourceUrl">(local files)</att>
         <att name="standard_name_vocabulary">CF Standard Name Table v70</att>
         <att name="subsetVariables">depth, timeseries_id, Instrument_Identifier, Serial_Number</att>
-        <att name="summary">QC'd (final) mooring data from 02GBP-35B</att>
-        <att name="title">Mooring Data from 02GBP-35B - final</att>
+        <att name="summary">QC'd (final) mooring data from 02GBP-5B</att>
+        <att name="title">Mooring Data from 02GBP-5B - final</att>
     </addAttributes>
     <dataVariable>
         <sourceName>time</sourceName>
