@@ -1,5 +1,5 @@
 <dataset type="EDDTableFromMultidimNcFiles" datasetID="ACOD_CTD-250" active="true">
-    <fileDir>/home/foci_lfstore/foci_ancillary_erddap_datasets/foci_rehosted/ACOD/v1/</fileDir>
+    <fileDir>/home/foci_lfstore/foci_ancillary_erddap_datasets/foci_rehosted/ACOD/</fileDir>
     <fileNameRegex>ACOD_CTD-250_v1.0.nc</fileNameRegex>
     <pathRegex>.*</pathRegex>
     <metadataFrom>last</metadataFrom>
