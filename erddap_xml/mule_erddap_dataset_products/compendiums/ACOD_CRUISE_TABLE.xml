@@ -1,5 +1,5 @@
 <dataset type="EDDTableFromAsciiFiles" datasetID="ACOD_CRUISE_TABLE" active="true">
-    <fileDir>/home/foci_lfstore/foci_ancillary_erddap_datasets/compendiums/ACOD/v1/</fileDir>
+    <fileDir>/home/foci_lfstore/foci_ancillary_erddap_datasets/foci_rehosted/ACOD/</fileDir>
     <fileNameRegex>ACOD_CRUISE_v1.0.csv</fileNameRegex>
     <pathRegex>.*</pathRegex>
     <metadataFrom>last</metadataFrom>
