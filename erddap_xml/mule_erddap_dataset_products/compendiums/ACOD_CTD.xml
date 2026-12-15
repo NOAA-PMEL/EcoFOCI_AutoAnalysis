@@ -27,7 +27,7 @@
     </addAttributes>
     <dataVariable>
         <sourceName>PROFILE</sourceName>
-        <destinationName>PROFILE</destinationName>
+        <destinationName>profile_id</destinationName>
         <dataType>int</dataType>
         <!-- sourceAttributes>
             <att name="comment">instance dimension</att>
@@ -39,6 +39,7 @@
             <att name="colorBarMaximum" type="double">100.0</att>
             <att name="colorBarMinimum" type="double">0.0</att>
             <att name="ioos_category">Identifier</att>
+            <att name="cf_role">profile_id</att> 
         </addAttributes>
     </dataVariable>
     <dataVariable>
@@ -280,7 +281,7 @@
             <att name="ioos_category">Identifier</att>
         </addAttributes>
     </dataVariable>    
-    <dataVariable>
+    <!-- <dataVariable>
         <sourceName>=row.columnString("CRUISE_NUMBER") + "_" + row.columnString("CAST")</sourceName>
         <destinationName>profile_id</destinationName>
         <dataType>String</dataType>
@@ -289,5 +290,5 @@
             <att name="long_name">Profile ID</att>
             <att name="cf_role">profile_id</att> 
         </addAttributes>
-    </dataVariable>
+    </dataVariable> -->
 </dataset>
