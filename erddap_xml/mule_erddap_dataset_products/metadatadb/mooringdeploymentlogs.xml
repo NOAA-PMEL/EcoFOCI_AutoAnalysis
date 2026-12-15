@@ -119,7 +119,7 @@
         </addAttributes>
     </dataVariable>
     <dataVariable>
-        <sourceName>Latitude_x</sourceName>
+        <sourceName>latitudeN</sourceName>
         <destinationName>latitudeN</destinationName>
         <dataType>String</dataType>
         <!-- sourceAttributes>
@@ -132,7 +132,7 @@
         </addAttributes>
     </dataVariable>
     <dataVariable>
-        <sourceName>Longitude_x</sourceName>
+        <sourceName>longitudeW</sourceName>
         <destinationName>longitudeW</destinationName>
         <dataType>String</dataType>
         <!-- sourceAttributes>
