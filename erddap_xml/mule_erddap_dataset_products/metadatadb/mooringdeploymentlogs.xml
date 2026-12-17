@@ -236,5 +236,16 @@
             <att name="long_name">Chief Scientist</att>
         </addAttributes>
     </dataVariable>
+    <dataVariable>
+        <sourceName>MeasurementType</sourceName>
+        <destinationName>MeasurementType</destinationName>
+        <dataType>String</dataType>
+        <!-- sourceAttributes>
+        </sourceAttributes -->
+        <addAttributes>
+            <att name="ioos_category">Location</att>
+            <att name="long_name">Measurement Type</att>
+        </addAttributes>
+    </dataVariable>    
 </dataset>
 
